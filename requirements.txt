@@ -1,0 +1,17 @@
+# Core Data Processing
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+joblib
+
+# API Framework
+fastapi
+uvicorn
+
+# Environment Variables
+python-dotenv
+
+# Optional (recommended for production logging & validation)
+pydantic
